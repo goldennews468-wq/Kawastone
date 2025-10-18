@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Download starting…</title>
+  <script>
+    window.onload = () => {
+      const url = "https://dl.dropboxusercontent.com/scl/fi/79wskcb7vn4r08fm6wqr8/Kawastone-Boo-ft-Linqoboy.mp3?rlkey=im6kpepvcmwclhmzdjw6a90zr&st=tckkmhy6";
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "Kawastone-Boo-ft-Linqoboy.mp3";
+      a.style.display = "none";
+      document.body.appendChild(a);
+      a.click();                 // user-initiated click = forces download
+      document.body.removeChild(a);
+    };
+  </script>
+</head>
+<body>
+  <p>If the download doesn’t start, <a href="https://dl.dropboxusercontent.com/scl/fi/79wskcb7vn4r08fm6wqr8/Kawastone-Boo-ft-Linqoboy.mp3?rlkey=im6kpepvcmwclhmzdjw6a90zr&st=tckkmhy6" download>tap here</a>.</p>
+</body>
+</html>
